@@ -1,0 +1,20 @@
+[
+  {
+    "query": "Как согласовать удалённую работу?",
+    "relevant_sources": [
+      "remote_work_policy.md"
+    ]
+  },
+  {
+    "query": "Что делать при потере пропуска?",
+    "relevant_sources": [
+      "office_access_rules.md"
+    ]
+  },
+  {
+    "query": "Какие документы нужны для компенсации?",
+    "relevant_sources": [
+      "expense_reimbursement.md"
+    ]
+  }
+]
