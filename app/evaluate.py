@@ -9,7 +9,7 @@ def evaluate(retriever, dataset, k=5):
         expected = set(item["relevant_sources"])
         ranked_sources = [r.get("metadata", {}).get("source", "") for r in results]
         found = [i for i, source in enumerate(ranked_sources, 1) if any(e in source for e in expected)]
-        hits += int(bool(found))
+        hits += int(bool(found) and found[0] == 1)
         reciprocal += 1.0 / found[0] if found else 0.0
         total_relevant += len(expected)
         retrieved_relevant += len(set(s for s in ranked_sources if any(e in s for e in expected)))

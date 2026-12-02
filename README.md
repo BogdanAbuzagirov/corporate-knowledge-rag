@@ -9,7 +9,7 @@
 - векторизация через Ollama (`nomic-embed-text`);
 - хранение векторов в Qdrant;
 - гибридный поиск: BM25 + dense retrieval + Reciprocal Rank Fusion;
-- генерация ответа через Ollama (`llama3.2:1b`);
+- генерация ответа через Ollama (`qwen2.5:3b`);
 - API: `/health`, `/ingest`, `/search`, `/ask`;
 - простая оценка retrieval: Hit@1, Recall@5, MRR@5.
 
@@ -28,7 +28,7 @@ Ollama запускается отдельно на хосте. Установи
 
 ```bash
 ollama pull nomic-embed-text
-ollama pull llama3.2:1b
+ollama pull qwen2.5:3b
 ```
 
 Если приложение работает в Docker на Linux, `OLLAMA_BASE_URL` может потребовать
